@@ -1,0 +1,29 @@
+{
+  "productId": "clinic",
+  "productName": "Solvaryn Clinic",
+  "productVersion": "1.0.1",
+  "productLogo": "./branding/clinic.svg",
+  "productIcon": "./branding/clinic.svg",
+  "productTheme": {
+    "accent": "#0f766e",
+    "accentForeground": "#ffffff"
+  },
+  "enabledModules": [
+    "core",
+    "care",
+    "clinic"
+  ],
+  "defaultRoute": "/dashboard",
+  "requiredPermissions": [
+    "care.read"
+  ],
+  "licenseType": "commercial",
+  "database": {
+    "engine": "sqlite",
+    "filename": "solvaryn.db"
+  },
+  "updateChannel": "stable-clinic",
+  "appId": "com.solvaryn.clinic",
+  "dataDir": "clinic",
+  "installerName": "Solvaryn-Clinic-Setup.exe"
+}

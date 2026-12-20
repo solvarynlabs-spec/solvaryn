@@ -1,0 +1,30 @@
+{
+  "productId": "stock",
+  "productName": "Solvaryn Stock",
+  "productVersion": "1.0.1",
+  "productLogo": "./branding/stock.svg",
+  "productIcon": "./branding/stock.svg",
+  "productTheme": {
+    "accent": "#1f4f8f",
+    "accentForeground": "#ffffff"
+  },
+  "enabledModules": [
+    "core",
+    "catalog",
+    "stock",
+    "reports"
+  ],
+  "defaultRoute": "/dashboard",
+  "requiredPermissions": [
+    "stock.read"
+  ],
+  "licenseType": "commercial",
+  "database": {
+    "engine": "sqlite",
+    "filename": "solvaryn.db"
+  },
+  "updateChannel": "stable-stock",
+  "appId": "com.solvaryn.stock",
+  "dataDir": "stock",
+  "installerName": "Solvaryn-Stock-Setup.exe"
+}

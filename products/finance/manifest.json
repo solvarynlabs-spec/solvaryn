@@ -1,0 +1,29 @@
+{
+  "productId": "finance",
+  "productName": "Solvaryn Finance",
+  "productVersion": "1.0.1",
+  "productLogo": "./branding/finance.svg",
+  "productIcon": "./branding/finance.svg",
+  "productTheme": {
+    "accent": "#1f4f8f",
+    "accentForeground": "#ffffff"
+  },
+  "enabledModules": [
+    "core",
+    "finance",
+    "reports"
+  ],
+  "defaultRoute": "/dashboard",
+  "requiredPermissions": [
+    "finance.read"
+  ],
+  "licenseType": "commercial",
+  "database": {
+    "engine": "sqlite",
+    "filename": "solvaryn.db"
+  },
+  "updateChannel": "stable-finance",
+  "appId": "com.solvaryn.finance",
+  "dataDir": "finance",
+  "installerName": "Solvaryn-Finance-Setup.exe"
+}

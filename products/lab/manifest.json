@@ -1,0 +1,29 @@
+{
+  "productId": "lab",
+  "productName": "Solvaryn Lab",
+  "productVersion": "1.0.1",
+  "productLogo": "./branding/lab.svg",
+  "productIcon": "./branding/lab.svg",
+  "productTheme": {
+    "accent": "#4338ca",
+    "accentForeground": "#ffffff"
+  },
+  "enabledModules": [
+    "core",
+    "care",
+    "lab"
+  ],
+  "defaultRoute": "/dashboard",
+  "requiredPermissions": [
+    "lab.read"
+  ],
+  "licenseType": "commercial",
+  "database": {
+    "engine": "sqlite",
+    "filename": "solvaryn.db"
+  },
+  "updateChannel": "stable-lab",
+  "appId": "com.solvaryn.lab",
+  "dataDir": "lab",
+  "installerName": "Solvaryn-Lab-Setup.exe"
+}

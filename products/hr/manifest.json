@@ -1,0 +1,29 @@
+{
+  "productId": "hr",
+  "productName": "Solvaryn RH",
+  "productVersion": "1.0.1",
+  "productLogo": "./branding/hr.svg",
+  "productIcon": "./branding/hr.svg",
+  "productTheme": {
+    "accent": "#1f4f8f",
+    "accentForeground": "#ffffff"
+  },
+  "enabledModules": [
+    "core",
+    "hr",
+    "reports"
+  ],
+  "defaultRoute": "/dashboard",
+  "requiredPermissions": [
+    "hr.read"
+  ],
+  "licenseType": "commercial",
+  "database": {
+    "engine": "sqlite",
+    "filename": "solvaryn.db"
+  },
+  "updateChannel": "stable-hr",
+  "appId": "com.solvaryn.hr",
+  "dataDir": "hr",
+  "installerName": "Solvaryn-RH-Setup.exe"
+}

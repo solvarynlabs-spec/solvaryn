@@ -1,0 +1,38 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+src-tauri/target
+src-tauri/gen
+coverage
+.vite
+*.log
+.env
+.env.*
+
+# Solvaryn
+dist-electron
+release
+tools/license/private-key.pem
+*.lic
+
+# Solvaryn build output
+dist-electron
+release
+build/icon.ico
+# License signing key: never commit
+tools/license/private-key.pem
+build/icons
+dist-admin
+marketplace/studio/dist
+
+# Secrets: never commit
+*.pem
+release/liens-telechargement-prives.txt
+release/acces-admin-commandes.txt
+.claude/settings.local.json
+
+# Separate repo (solvarynlabs-spec/solvaryn-marketplace) and local deps
+marketplace/site/
+server/node_modules

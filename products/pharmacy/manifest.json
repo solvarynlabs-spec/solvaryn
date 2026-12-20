@@ -1,0 +1,33 @@
+{
+  "productId": "pharmacy",
+  "productName": "Solvaryn Pharmacy",
+  "productVersion": "1.0.1",
+  "productLogo": "./branding/pharmacy.svg",
+  "productIcon": "./branding/pharmacy.svg",
+  "productTheme": {
+    "accent": "#15803d",
+    "accentForeground": "#ffffff"
+  },
+  "enabledModules": [
+    "core",
+    "catalog",
+    "stock",
+    "pos",
+    "invoice",
+    "pharmacy",
+    "reports"
+  ],
+  "defaultRoute": "/dashboard",
+  "requiredPermissions": [
+    "pharmacy.read"
+  ],
+  "licenseType": "commercial",
+  "database": {
+    "engine": "sqlite",
+    "filename": "solvaryn.db"
+  },
+  "updateChannel": "stable-pharmacy",
+  "appId": "com.solvaryn.pharmacy",
+  "dataDir": "pharmacy",
+  "installerName": "Solvaryn-Pharmacy-Setup.exe"
+}

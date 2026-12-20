@@ -1,0 +1,218 @@
+{
+  "clinic": {
+    "name": "Solvaryn Clinic",
+    "modules": [
+      "core",
+      "care",
+      "clinic"
+    ],
+    "installer": "Solvaryn-Clinic-Setup.exe",
+    "version": "1.0.0",
+    "prices": {
+      "subscription": 22000,
+      "lifetime": 64000
+    }
+  },
+  "crm": {
+    "name": "Solvaryn CRM",
+    "modules": [
+      "core",
+      "crm",
+      "reports"
+    ],
+    "installer": "Solvaryn-CRM-Setup.exe",
+    "version": "1.0.0",
+    "prices": {
+      "subscription": 20000,
+      "lifetime": 58000
+    }
+  },
+  "dental": {
+    "name": "Solvaryn Dental",
+    "modules": [
+      "core",
+      "care",
+      "dental"
+    ],
+    "installer": "Solvaryn-Dental-Setup.exe",
+    "version": "1.0.0",
+    "prices": {
+      "subscription": 24000,
+      "lifetime": 69000
+    }
+  },
+  "erp": {
+    "name": "Solvaryn ERP",
+    "modules": [
+      "core",
+      "catalog",
+      "stock",
+      "pos",
+      "invoice",
+      "crm",
+      "hr",
+      "finance",
+      "payroll",
+      "reports"
+    ],
+    "installer": "Solvaryn-ERP-Setup.exe",
+    "version": "1.0.0",
+    "prices": {
+      "subscription": 98000,
+      "lifetime": 290000
+    }
+  },
+  "finance": {
+    "name": "Solvaryn Finance",
+    "modules": [
+      "core",
+      "finance",
+      "reports"
+    ],
+    "installer": "Solvaryn-Finance-Setup.exe",
+    "version": "1.0.0",
+    "prices": {
+      "subscription": 22000,
+      "lifetime": 64000
+    }
+  },
+  "hr": {
+    "name": "Solvaryn RH",
+    "modules": [
+      "core",
+      "hr",
+      "reports"
+    ],
+    "installer": "Solvaryn-RH-Setup.exe",
+    "version": "1.0.0",
+    "prices": {
+      "subscription": 20000,
+      "lifetime": 58000
+    }
+  },
+  "invoice": {
+    "name": "Solvaryn Invoice",
+    "modules": [
+      "core",
+      "catalog",
+      "invoice",
+      "crm",
+      "reports"
+    ],
+    "installer": "Solvaryn-Invoice-Setup.exe",
+    "version": "1.0.0",
+    "prices": {
+      "subscription": 18000,
+      "lifetime": 52000
+    }
+  },
+  "lab": {
+    "name": "Solvaryn Lab",
+    "modules": [
+      "core",
+      "care",
+      "lab"
+    ],
+    "installer": "Solvaryn-Lab-Setup.exe",
+    "version": "1.0.0",
+    "prices": {
+      "subscription": 28000,
+      "lifetime": 82000
+    }
+  },
+  "payroll": {
+    "name": "Solvaryn Payroll",
+    "modules": [
+      "core",
+      "hr",
+      "payroll",
+      "reports"
+    ],
+    "installer": "Solvaryn-Payroll-Setup.exe",
+    "version": "1.0.0",
+    "prices": {
+      "subscription": 26000,
+      "lifetime": 75000
+    }
+  },
+  "pharmacy": {
+    "name": "Solvaryn Pharmacy",
+    "modules": [
+      "core",
+      "catalog",
+      "stock",
+      "pos",
+      "invoice",
+      "pharmacy",
+      "reports"
+    ],
+    "installer": "Solvaryn-Pharmacy-Setup.exe",
+    "version": "1.0.0",
+    "prices": {
+      "subscription": 28000,
+      "lifetime": 82000
+    }
+  },
+  "physio": {
+    "name": "Solvaryn Physio",
+    "modules": [
+      "core",
+      "care",
+      "physio"
+    ],
+    "installer": "Solvaryn-Physio-Setup.exe",
+    "version": "1.0.0",
+    "prices": {
+      "subscription": 20000,
+      "lifetime": 58000
+    }
+  },
+  "pos": {
+    "name": "Solvaryn POS",
+    "modules": [
+      "core",
+      "catalog",
+      "stock",
+      "pos",
+      "reports"
+    ],
+    "installer": "Solvaryn-POS-Setup.exe",
+    "version": "1.0.0",
+    "prices": {
+      "subscription": 24000,
+      "lifetime": 69000
+    }
+  },
+  "stock": {
+    "name": "Solvaryn Stock",
+    "modules": [
+      "core",
+      "catalog",
+      "stock",
+      "reports"
+    ],
+    "installer": "Solvaryn-Stock-Setup.exe",
+    "version": "1.0.0",
+    "prices": {
+      "subscription": 24000,
+      "lifetime": 69000
+    }
+  },
+  "vet": {
+    "name": "Solvaryn Vet",
+    "modules": [
+      "core",
+      "catalog",
+      "stock",
+      "pos",
+      "vet",
+      "reports"
+    ],
+    "installer": "Solvaryn-Vet-Setup.exe",
+    "version": "1.0.0",
+    "prices": {
+      "subscription": 24000,
+      "lifetime": 69000
+    }
+  }
+}

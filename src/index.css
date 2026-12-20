@@ -1,0 +1,216 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--sv-font-sans);
+  --font-display: var(--sv-font-display);
+  --color-canvas: var(--sv-canvas);
+  --color-surface: var(--sv-surface);
+  --color-raised: var(--sv-raised);
+  --color-line: var(--sv-line);
+  --color-ink: var(--sv-ink);
+  --color-muted: var(--sv-muted);
+  --color-faint: var(--sv-faint);
+  --color-accent: var(--sv-accent);
+  --color-accent-ink: var(--sv-accent-ink);
+  --color-sidebar: var(--sv-sidebar);
+  --color-sidebar-ink: var(--sv-sidebar-ink);
+  --color-sidebar-muted: var(--sv-sidebar-muted);
+  --color-sidebar-active: var(--sv-sidebar-active);
+  --color-titlebar: var(--sv-titlebar);
+  --color-danger: var(--sv-danger);
+  --color-ok: var(--sv-ok);
+  --color-warn: var(--sv-warn);
+}
+
+:root {
+  --sv-font-sans: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --sv-font-display: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  --sv-radius: 6px;
+  --sv-canvas: #f3f5f8;
+  --sv-surface: #ffffff;
+  --sv-raised: #eef1f5;
+  --sv-line: #dde2e9;
+  --sv-ink: #1d2433;
+  --sv-muted: #5a6474;
+  --sv-faint: #8b94a3;
+  --sv-accent: #1f4f8f;
+  --sv-accent-ink: #ffffff;
+  --sv-sidebar: #f8f9fb;
+  --sv-sidebar-ink: #1d2433;
+  --sv-sidebar-muted: #5a6474;
+  --sv-sidebar-active: #e6edf7;
+  --sv-titlebar: #eceff3;
+  --sv-danger: #b42318;
+  --sv-ok: #17804a;
+  --sv-warn: #a35c06;
+  --sv-shadow: 0 1px 2px rgba(16, 24, 40, 0.05);
+}
+
+html.dark {
+  --sv-shadow: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--sv-canvas);
+  color: var(--sv-ink);
+  font-family: var(--sv-font-sans);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+h1,
+h2,
+.sv-display {
+  font-family: var(--sv-font-display);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--sv-accent);
+  outline-offset: 2px;
+}
+
+.sv-panel {
+  background: var(--sv-surface);
+  border: 1px solid var(--sv-line);
+  border-radius: var(--sv-radius);
+  box-shadow: var(--sv-shadow);
+}
+
+/* Icons: thinner, regular strokes for a calmer look. */
+svg.lucide {
+  stroke-width: 1.75;
+}
+
+.sv-icon-tile {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--sv-radius);
+  background: color-mix(in srgb, var(--sv-accent) 10%, transparent);
+  color: var(--sv-accent);
+  flex-shrink: 0;
+}
+
+.sv-kicker {
+  color: var(--sv-faint);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+
+[data-product="pos"] .sv-touch {
+  min-height: 44px;
+}
+
+[dir="rtl"] .sv-flip {
+  transform: scaleX(-1);
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--sv-muted) 35%, transparent);
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@keyframes sv-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes sv-pop-in {
+  from { opacity: 0; transform: translateY(4px) scale(0.985); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes sv-slide-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+.sv-fade { animation: sv-fade-in 160ms ease-out; }
+.sv-pop { animation: sv-pop-in 160ms ease-out; }
+.sv-slide-up { animation: sv-slide-in 200ms ease-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  .sv-fade, .sv-pop, .sv-slide-up { animation: none; }
+}
+
+.sv-num, input.sv-num {
+  font-variant-numeric: tabular-nums;
+}
+
+input[type="date"], input[type="month"] {
+  color-scheme: inherit;
+}
+
+/* ------------------------------------------------------------------ */
+/* Health editions: medical look (coloured sidebar, clinical surfaces) */
+/* ------------------------------------------------------------------ */
+html[data-look="medical"] .sv-side {
+  border-color: transparent;
+  background: linear-gradient(180deg, var(--sv-sidebar) 0%, color-mix(in srgb, var(--sv-sidebar) 82%, #000) 100%);
+}
+html[data-look="medical"] .sv-side-group {
+  color: var(--sv-sidebar-muted);
+  opacity: 0.7;
+}
+html[data-look="medical"] .sv-side-item:hover {
+  background: rgb(255 255 255 / 0.08);
+  color: var(--sv-sidebar-ink);
+}
+html[data-look="medical"] .sv-side-item.sv-active,
+html[data-look="medical"] .sv-side-item.sv-active:hover {
+  background: rgb(255 255 255 / 0.15);
+  color: #fff;
+  border-inline-start: 3px solid rgb(255 255 255 / 0.9);
+  padding-inline-start: calc(0.625rem - 3px);
+}
+html[data-look="medical"] .sv-side-foot {
+  border-color: rgb(255 255 255 / 0.1);
+}
+html[data-look="medical"] .sv-titlebar {
+  border-color: transparent;
+  color: rgb(255 255 255 / 0.78);
+}
+html[data-look="medical"] .sv-tb-btn {
+  color: rgb(255 255 255 / 0.75);
+}
+html[data-look="medical"] .sv-tb-btn:hover {
+  background: rgb(255 255 255 / 0.1);
+  color: #fff;
+}
+html[data-look="medical"] main {
+  background-image: radial-gradient(ellipse 60% 40% at 100% 0%, color-mix(in srgb, var(--sv-accent) 7%, transparent), transparent 70%);
+}

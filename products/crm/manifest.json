@@ -1,0 +1,29 @@
+{
+  "productId": "crm",
+  "productName": "Solvaryn CRM",
+  "productVersion": "1.0.1",
+  "productLogo": "./branding/crm.svg",
+  "productIcon": "./branding/crm.svg",
+  "productTheme": {
+    "accent": "#1f4f8f",
+    "accentForeground": "#ffffff"
+  },
+  "enabledModules": [
+    "core",
+    "crm",
+    "reports"
+  ],
+  "defaultRoute": "/dashboard",
+  "requiredPermissions": [
+    "crm.read"
+  ],
+  "licenseType": "commercial",
+  "database": {
+    "engine": "sqlite",
+    "filename": "solvaryn.db"
+  },
+  "updateChannel": "stable-crm",
+  "appId": "com.solvaryn.crm",
+  "dataDir": "crm",
+  "installerName": "Solvaryn-CRM-Setup.exe"
+}

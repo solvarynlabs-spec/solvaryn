@@ -1,0 +1,36 @@
+{
+  "productId": "erp",
+  "productName": "Solvaryn ERP",
+  "productVersion": "1.0.1",
+  "productLogo": "./branding/erp.svg",
+  "productIcon": "./branding/erp.svg",
+  "productTheme": {
+    "accent": "#1f4f8f",
+    "accentForeground": "#ffffff"
+  },
+  "enabledModules": [
+    "core",
+    "catalog",
+    "stock",
+    "pos",
+    "invoice",
+    "crm",
+    "hr",
+    "finance",
+    "payroll",
+    "reports"
+  ],
+  "defaultRoute": "/dashboard",
+  "requiredPermissions": [
+    "erp.read"
+  ],
+  "licenseType": "enterprise",
+  "database": {
+    "engine": "sqlite",
+    "filename": "solvaryn.db"
+  },
+  "updateChannel": "stable-erp",
+  "appId": "com.solvaryn.erp",
+  "dataDir": "erp",
+  "installerName": "Solvaryn-ERP-Setup.exe"
+}

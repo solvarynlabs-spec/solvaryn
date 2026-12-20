@@ -1,0 +1,29 @@
+{
+  "productId": "dental",
+  "productName": "Solvaryn Dental",
+  "productVersion": "1.0.1",
+  "productLogo": "./branding/dental.svg",
+  "productIcon": "./branding/dental.svg",
+  "productTheme": {
+    "accent": "#0e7490",
+    "accentForeground": "#ffffff"
+  },
+  "enabledModules": [
+    "core",
+    "care",
+    "dental"
+  ],
+  "defaultRoute": "/dashboard",
+  "requiredPermissions": [
+    "care.read"
+  ],
+  "licenseType": "commercial",
+  "database": {
+    "engine": "sqlite",
+    "filename": "solvaryn.db"
+  },
+  "updateChannel": "stable-dental",
+  "appId": "com.solvaryn.dental",
+  "dataDir": "dental",
+  "installerName": "Solvaryn-Dental-Setup.exe"
+}

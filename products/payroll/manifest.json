@@ -1,0 +1,30 @@
+{
+  "productId": "payroll",
+  "productName": "Solvaryn Payroll",
+  "productVersion": "1.0.1",
+  "productLogo": "./branding/payroll.svg",
+  "productIcon": "./branding/payroll.svg",
+  "productTheme": {
+    "accent": "#1f4f8f",
+    "accentForeground": "#ffffff"
+  },
+  "enabledModules": [
+    "core",
+    "hr",
+    "payroll",
+    "reports"
+  ],
+  "defaultRoute": "/dashboard",
+  "requiredPermissions": [
+    "payroll.read"
+  ],
+  "licenseType": "commercial",
+  "database": {
+    "engine": "sqlite",
+    "filename": "solvaryn.db"
+  },
+  "updateChannel": "stable-payroll",
+  "appId": "com.solvaryn.payroll",
+  "dataDir": "payroll",
+  "installerName": "Solvaryn-Payroll-Setup.exe"
+}

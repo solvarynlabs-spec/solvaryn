@@ -1,0 +1,97 @@
+openapi: 3.0.3
+info:
+  title: Solvaryn Marketplace API
+  version: 0.1.0
+  description: Contrats préparatoires. Le site Marketplace n’est pas implémenté dans cette phase.
+servers:
+  - url: https://api.solvaryn.example/v1
+paths:
+  /products:
+    get:
+      summary: Lister les produits commercialisés
+      responses:
+        "200":
+          description: Catalogue
+  /products/{productId}:
+    get:
+      summary: Fiche produit
+      parameters:
+        - in: path
+          name: productId
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Détail
+  /products/{productId}/releases:
+    get:
+      summary: Versions et canaux de mise à jour
+      parameters:
+        - in: path
+          name: productId
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Releases
+  /downloads/{releaseId}:
+    get:
+      summary: Télécharger un installateur signé
+      parameters:
+        - in: path
+          name: releaseId
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Binaire
+  /customers:
+    post:
+      summary: Créer un compte client
+      responses:
+        "201":
+          description: Client créé
+  /orders:
+    post:
+      summary: Acheter un produit ou un module
+      responses:
+        "201":
+          description: Commande
+  /licenses:
+    get:
+      summary: Licences du client authentifié
+      responses:
+        "200":
+          description: Licences
+  /licenses/activate:
+    post:
+      summary: Activer une licence sur un poste
+      responses:
+        "200":
+          description: Licence signée
+  /licenses/deactivate:
+    post:
+      summary: Libérer un poste
+      responses:
+        "200":
+          description: Désactivé
+  /subscriptions:
+    get:
+      summary: Abonnements du client
+      responses:
+        "200":
+          description: Abonnements
+  /updates/check:
+    post:
+      summary: Vérifier une mise à jour signée
+      responses:
+        "200":
+          description: Manifeste de mise à jour
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer

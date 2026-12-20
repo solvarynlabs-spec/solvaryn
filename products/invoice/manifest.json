@@ -1,0 +1,31 @@
+{
+  "productId": "invoice",
+  "productName": "Solvaryn Invoice",
+  "productVersion": "1.0.1",
+  "productLogo": "./branding/invoice.svg",
+  "productIcon": "./branding/invoice.svg",
+  "productTheme": {
+    "accent": "#1f4f8f",
+    "accentForeground": "#ffffff"
+  },
+  "enabledModules": [
+    "core",
+    "catalog",
+    "invoice",
+    "crm",
+    "reports"
+  ],
+  "defaultRoute": "/dashboard",
+  "requiredPermissions": [
+    "invoice.read"
+  ],
+  "licenseType": "commercial",
+  "database": {
+    "engine": "sqlite",
+    "filename": "solvaryn.db"
+  },
+  "updateChannel": "stable-invoice",
+  "appId": "com.solvaryn.invoice",
+  "dataDir": "invoice",
+  "installerName": "Solvaryn-Invoice-Setup.exe"
+}

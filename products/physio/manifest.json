@@ -1,0 +1,29 @@
+{
+  "productId": "physio",
+  "productName": "Solvaryn Physio",
+  "productVersion": "1.0.1",
+  "productLogo": "./branding/physio.svg",
+  "productIcon": "./branding/physio.svg",
+  "productTheme": {
+    "accent": "#0369a1",
+    "accentForeground": "#ffffff"
+  },
+  "enabledModules": [
+    "core",
+    "care",
+    "physio"
+  ],
+  "defaultRoute": "/dashboard",
+  "requiredPermissions": [
+    "physio.read"
+  ],
+  "licenseType": "commercial",
+  "database": {
+    "engine": "sqlite",
+    "filename": "solvaryn.db"
+  },
+  "updateChannel": "stable-physio",
+  "appId": "com.solvaryn.physio",
+  "dataDir": "physio",
+  "installerName": "Solvaryn-Physio-Setup.exe"
+}

@@ -1,0 +1,100 @@
+{
+  "clinic": {
+    "version": "1.0.1",
+    "file": "Solvaryn-Clinic-Setup.exe",
+    "sha512": "+gW2G2Hq73OB4lvcqueMSHt8A3tqdlimR7OhRza0QNuf3KbkhY1ddgiqfQKnGAd4QYYpKuvkHFNMcHW/vv/ckw==",
+    "size": 122829065,
+    "releaseDate": "2026-12-18T20:36:12.372Z"
+  },
+  "crm": {
+    "version": "1.0.1",
+    "file": "Solvaryn-CRM-Setup.exe",
+    "sha512": "ey6SwoN7pLIjsj+8eleV+IoSbB0wNp+nmJWNHhH+tte3T6oKHj4JmJY8odPyhzHCrNRntF0D8QiqujfghkcqTA==",
+    "size": 122889486,
+    "releaseDate": "2026-12-18T20:36:12.372Z"
+  },
+  "dental": {
+    "version": "1.0.1",
+    "file": "Solvaryn-Dental-Setup.exe",
+    "sha512": "T6vsCa+1+awbqHmJx2+JNCTjaLew8fypIV6dLMU1/4p4M8uC1gAbroQnW7oa/wpYJcz3go5smb7pxIcjV5skbA==",
+    "size": 122837635,
+    "releaseDate": "2026-12-18T20:36:12.372Z"
+  },
+  "erp": {
+    "version": "1.0.1",
+    "file": "Solvaryn-ERP-Setup.exe",
+    "sha512": "ZFA9CkpVq288s7LRjuIVaA17mRhcJ1R6auKPdbDx/Kaw4yXURvZhIJpe1jm4WC5MQQWOLkGUSwsHr+5NZv8rKQ==",
+    "size": 122883067,
+    "releaseDate": "2026-12-18T20:36:12.372Z"
+  },
+  "finance": {
+    "version": "1.0.1",
+    "file": "Solvaryn-Finance-Setup.exe",
+    "sha512": "dSF8o/FM4XusLjVzXaN7cqtz8hPw0OqCbihBvFuFbBDB5KG3j+FyShmgFi/ZdYWbebDbDVVEhNDmQ3SAChD/CA==",
+    "size": 122803776,
+    "releaseDate": "2026-12-18T20:36:12.372Z"
+  },
+  "hr": {
+    "version": "1.0.1",
+    "file": "Solvaryn-RH-Setup.exe",
+    "sha512": "1bDbTUDh8Cp6O3KvSnfFA+xE+E5c+8YUnSbry2h0RKKuKPmztIXKEDZJprcgRLyJE2HDP6aecOZFOXv9/OpueQ==",
+    "size": 122840789,
+    "releaseDate": "2026-12-18T20:36:12.372Z"
+  },
+  "invoice": {
+    "version": "1.0.1",
+    "file": "Solvaryn-Invoice-Setup.exe",
+    "sha512": "Mp3pdKEqCNdSpvGNNOnHSD5IT/hNxo1gWfSE2biCtnDYD6LQrae6W3rOhOe4NHUPJDoQWdt+4vK4mZ+KvUgdeA==",
+    "size": 122820195,
+    "releaseDate": "2026-12-18T20:36:12.372Z"
+  },
+  "lab": {
+    "version": "1.0.1",
+    "file": "Solvaryn-Lab-Setup.exe",
+    "sha512": "P80ZshKnNdcjGfW3qUSqUkYrZ430O30IuCi4bZODSpEx7+k+FKhAznydillQTHVsqOo+WhcjSKmCmslfXR4s9Q==",
+    "size": 122882706,
+    "releaseDate": "2026-12-18T20:36:12.372Z"
+  },
+  "payroll": {
+    "version": "1.0.1",
+    "file": "Solvaryn-Payroll-Setup.exe",
+    "sha512": "49y09oaqtgI6luhR7XRtuYhDu1+3vp30n1fwwMnP6wWtWRecsTOkPI1z8O5eOK+w9NMbyUr6I/1W4N6WB3NXHw==",
+    "size": 122827809,
+    "releaseDate": "2026-12-18T20:36:12.372Z"
+  },
+  "pharmacy": {
+    "version": "1.0.1",
+    "file": "Solvaryn-Pharmacy-Setup.exe",
+    "sha512": "gsX2L5R4h+rNy9yvydyJY/52Xy3Ty3UiEgyo0ItMWBmRjRyp2L7mITUXjSO87VW82nMyYMZD27gMzp+/EbgUAQ==",
+    "size": 122894043,
+    "releaseDate": "2026-12-18T20:36:12.372Z"
+  },
+  "physio": {
+    "version": "1.0.1",
+    "file": "Solvaryn-Physio-Setup.exe",
+    "sha512": "NFZddBiRfg3/BlUALCfYeBDc/KRo47/gumLAhytzCjC4395i6PaTx5lJ8rt0WdLkNcCBsx9u4Enrcl99G12sbA==",
+    "size": 122884727,
+    "releaseDate": "2026-12-18T20:36:12.372Z"
+  },
+  "pos": {
+    "version": "1.0.1",
+    "file": "Solvaryn-POS-Setup.exe",
+    "sha512": "CThQHnakS1IO0UO7nZzlPgm7rUZwU5SKm/0uJdJfOVlux7eXEV1cE5lqZiuWyjaPxroiU7aXA9Q5K/QdtvmOjQ==",
+    "size": 122838521,
+    "releaseDate": "2026-12-18T20:36:12.372Z"
+  },
+  "stock": {
+    "version": "1.0.1",
+    "file": "Solvaryn-Stock-Setup.exe",
+    "sha512": "cxLOEPDoSUpsHp5B2eYmtnxrNXWpKTnUM01rvjNA9ViJrSqIkL8s+cJQ2mB2BpRIlgR6x/CpnfvswEPUmxr5Vw==",
+    "size": 122829370,
+    "releaseDate": "2026-12-18T20:36:12.372Z"
+  },
+  "vet": {
+    "version": "1.0.1",
+    "file": "Solvaryn-Vet-Setup.exe",
+    "sha512": "RQVO0CmUygJumTORfq5uXMTmRMhl1xvULgMrC3KDHs0OxCy1ZpvIDvC2dfN/ZxlHyHjFSws1mTUM41AfyMPKog==",
+    "size": 122910198,
+    "releaseDate": "2026-12-18T20:36:12.372Z"
+  }
+}

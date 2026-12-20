@@ -1,0 +1,31 @@
+{
+  "productId": "pos",
+  "productName": "Solvaryn POS",
+  "productVersion": "1.0.1",
+  "productLogo": "./branding/pos.svg",
+  "productIcon": "./branding/pos.svg",
+  "productTheme": {
+    "accent": "#1f4f8f",
+    "accentForeground": "#ffffff"
+  },
+  "enabledModules": [
+    "core",
+    "catalog",
+    "stock",
+    "pos",
+    "reports"
+  ],
+  "defaultRoute": "/dashboard",
+  "requiredPermissions": [
+    "pos.read"
+  ],
+  "licenseType": "commercial",
+  "database": {
+    "engine": "sqlite",
+    "filename": "solvaryn.db"
+  },
+  "updateChannel": "stable-pos",
+  "appId": "com.solvaryn.pos",
+  "dataDir": "pos",
+  "installerName": "Solvaryn-POS-Setup.exe"
+}

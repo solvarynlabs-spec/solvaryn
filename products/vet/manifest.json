@@ -1,0 +1,32 @@
+{
+  "productId": "vet",
+  "productName": "Solvaryn Vet",
+  "productVersion": "1.0.1",
+  "productLogo": "./branding/vet.svg",
+  "productIcon": "./branding/vet.svg",
+  "productTheme": {
+    "accent": "#047857",
+    "accentForeground": "#ffffff"
+  },
+  "enabledModules": [
+    "core",
+    "catalog",
+    "stock",
+    "pos",
+    "vet",
+    "reports"
+  ],
+  "defaultRoute": "/dashboard",
+  "requiredPermissions": [
+    "vet.read"
+  ],
+  "licenseType": "commercial",
+  "database": {
+    "engine": "sqlite",
+    "filename": "solvaryn.db"
+  },
+  "updateChannel": "stable-vet",
+  "appId": "com.solvaryn.vet",
+  "dataDir": "vet",
+  "installerName": "Solvaryn-Vet-Setup.exe"
+}
